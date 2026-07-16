@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "ir",
+	"version": "${version}",
+	"name": "Isolated Rules",
+	"description": "",
+	"authors": [
+		"Kaelos"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/ir/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.kaelos.isolatedrules.IR"
+		],
+		"client": [
+			"net.kaelos.isolatedrules.client.IRClient"
+		]
+	},
+	"mixins": [
+		"ir.mixins.json",
+		{
+			"config": "ir.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
